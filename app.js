@@ -228,7 +228,7 @@ const dealData = {
     cityclinic: {
         region: "emea",
         title: "CityClinic Group",
-        desc: "Vertically integrated European MedTech & premium healthcare corporation consolidator. Proven Marbella clinical baseline with 6-pillar digital scaling engine and Agentic AI SaaS. €12.5M Series A Raise.",
+        desc: "Vertically integrated European MedTech & premium healthcare corporation consolidator. Proven Marbella clinical baseline with 6-pillar digital scaling engine and Agentic AI SaaS. $13.7M Series A Raise.",
         docs: [
             { label: "Executive Summary (HTML)", url: "docs/cityclinic_exec_summary.html" },
             { label: "Executive Cover Letter (PDF)", url: "docs/cityclinic_cover_letter.pdf" },

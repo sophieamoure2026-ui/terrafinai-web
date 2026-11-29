@@ -10,23 +10,23 @@
     var extracted = null;
     var SAMPLES = {
         starhotels: {
-            text: 'Portfolio of hotel properties and development projects. 2025 results: revenue €340M, record EBITDA €108M (~31.8% margin). ' +
-                'Indicative, non-binding acquisition value €3.6B. Group portfolio spans 34 properties and 4,500+ rooms across Italy, London, Paris and New York. ' +
-                '2024 revenue €314.8M, EBITDA €102.7M. Flagship assets in Florence, Rome, Milan and Tuscany.',
+            text: 'Portfolio of hotel properties and development projects. 2025 results: revenue $372M, record EBITDA $118M (~31.8% margin). ' +
+                'Indicative, non-binding acquisition value $3.9B. Group portfolio spans 34 properties and 4,500+ rooms across Italy, London, Paris and New York. ' +
+                '2024 revenue $344M, EBITDA $112M. Flagship assets in Florence, Rome, Milan and Tuscany.',
             asset: 'Starhotels — Italian Hotel Portfolio',
             type: 'Hospitality',
             geo: 'Italy · Europe',
-            value: '€3.6B indicative'
+            value: '$3.9B indicative'
         },
         germany: {
             text: 'Selected portfolio of 14 hotel acquisition opportunities across Germany — Düsseldorf, Munich, Berlin, Heidelberg, Bonn, Bremen, Dortmund, Koblenz and Heligoland. ' +
-                'Luxury-branded, four- and 4.5-star, business and conference, wellness and mixed-use assets, priced from €2.75M to €400M. ' +
-                'Headline asset: Waldorf Astoria Berlin, €400M indicative, 152 keys per the memorandum; Hilton\'s public listing states 232 rooms/suites. ' +
-                'Aggregate advertised asking prices €677.35M; the itemized prices sum to €677.55M. Dortmund 3-star advertised 12.5% yield, not verified.',
+                'Luxury-branded, four- and 4.5-star, business and conference, wellness and mixed-use assets, priced from $3M to $437M. ' +
+                'Headline asset: Waldorf Astoria Berlin, $437M indicative, 152 keys per the memorandum; Hilton\'s public listing states 232 rooms/suites. ' +
+                'Aggregate advertised asking prices $741M; the itemized prices sum to $741M. Dortmund 3-star advertised 12.5% yield, not verified.',
             asset: 'Germany — Hotel Acquisition Portfolio',
             type: 'Hospitality',
             geo: 'Germany · Europe',
-            value: '€677.35M aggregate'
+            value: '$741M aggregate'
         }
     };
 

@@ -122,7 +122,7 @@
                 '<div class="tf-field"><label for="rg-firm">Firm / fund</label><input id="rg-firm" type="text" autocomplete="organization" required></div></div>' +
                 '<div class="tf-field-row"><div class="tf-field"><label for="rg-email">Corporate email</label><input id="rg-email" type="email" autocomplete="email" required><div class="tf-hint">Corporate domain required — Gmail, Yahoo, Outlook and other personal providers are refused.</div></div>' +
                 '<div class="tf-field"><label for="rg-role">Role</label><select id="rg-role"><option>Investment Committee</option><option>Acquisitions</option><option>Family Office Principal</option><option>Fund Manager</option><option>Advisor / Intermediary</option></select></div></div>' +
-                '<div class="tf-field"><label for="rg-ticket">Ticket size you can deploy on this mandate</label><select id="rg-ticket"><option>€10M – €50M</option><option>€50M – €100M</option><option>€100M – €500M</option><option>€500M+</option></select></div>' +
+                '<div class="tf-field"><label for="rg-ticket">Ticket size you can deploy on this mandate</label><select id="rg-ticket"><option>$10.9M – $55M</option><option>$55M – $109M</option><option>$109M – $547M</option><option>$547M+</option></select></div>' +
                 '<div class="tf-field"><label><input type="checkbox" id="rg-alerts" checked style="width:auto;"> Alert me when new diligence posts for this mandate</label></div>' +
                 '<div class="tf-error" id="rg-error"></div>' +
                 '<button class="tf-btn" type="submit">REGISTER &amp; CONTINUE →</button></form></div>';
